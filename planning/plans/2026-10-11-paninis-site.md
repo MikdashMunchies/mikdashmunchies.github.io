@@ -1,6 +1,6 @@
 # David's Meat Paninis Site — Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> Work through the tasks in order and tick each `- [ ]` box as it is done.
 
 **Goal:** A static ordering site + admin page for David's Meat Paninis, backed by a Google Sheet via Apps Script.
 

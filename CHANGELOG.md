@@ -6,6 +6,12 @@ Notable changes to **this project**, newest first. One dated block per working s
 
 ---
 
+## 2026-12-22
+
+### Changed
+- `CLAUDE.md`: removed the "Start here" checklist (the startup hook does it).
+- Old plans no longer require the Superpowers plugin, which is now off.
+
 ## 2026-11-05
 
 ### Changed
