@@ -4,23 +4,9 @@
 
 ---
 
-## 🟢 Start here
-
-**New session? Do this before anything else:**
-
-1. `git status` and `git log --oneline -5` — see what's uncommitted.
-2. `git fetch` — report if the remote is ahead.
-3. Read **Current Project Status** below.
-4. Read the newest file in `session-logs/`.
-5. Report back: current state, goal, priorities, blockers, and where the last session said to pick up. Then start.
-
-**Finishing up?** Run `/wrap-up` — it updates this file, writes the session log, promotes anything reusable to the global rulebook, and commits.
-
----
-
 ## Current Project Status
 
-*Update this at the end of every session. A future session reads it first.*
+*Only what is true now, about one screen. Finished work belongs in `session-logs/`.*
 
 - **Current Phase:** 5 shops built. **Real client: Eli's Kitchen** (Sheet "Eli's Kitchen - Orders", script
   "Eli's Kitchen Shop", deployment `AKfycbyOIN6S…`). **David's Meat Paninis is not a client** (Ethan, 2026-10-16):
